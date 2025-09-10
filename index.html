@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand Design Studio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class=">logo"><img src="Assets/Logo_NSC.png" alt=""></a>
+            <ul class="nav-links">
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li>
+                    <div class="search-box">
+                        <input type="text" placeholder="Buscar...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section con Slider -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide slide1 active">
+                <div class="slide-content">
+                    <img src="Assets/nav_Identidad_Visual.jpg" alt="Identidad_Visual">
+                </div>
+            </div>
+            <div class="slide slide2">
+                <div class="slide-content">
+                    <h2>Diseño Editorial</h2>
+                    <img src="Assets/nav_Diseño_Editorial.png" alt="Diseño_Editorial">
+                </div>
+            </div>
+            <div class="slide slide3">
+                <div class="slide-content">
+                    <img src="Assets/nav_Formacion.png" alt="Formacion">
+                </div>
+            </div>
+        </div>
+        <div class="slide-indicators">
+            <div class="indicator active" data-slide="0">Identidad Visual</div>
+            <div class="indicator" data-slide="1">Diseño Editorial</div>
+            <div class="indicator" data-slide="2">Formación</div>
+        </div>
+    </section>
+
+    <section>
+        <div class="cards_main">
+                <div class="cards_main" data-category="identity">
+                    <div class="project-image project1">
+                        <img src="Assets/Identidad_Visual.png" alt="Identidad_Visual" style="width: 264px;height: 264px;">
+                    </div>
+                    <div class="project-info">
+                        <h3>Identidad Visual</h3>
+                        <p>Creación de marcas, aplicación en diversos soportes como tarjetas, folletos, rótulos, roll ups; Desarrollo de manuales de Identidad, supervisión de trabajo de imprenta...</p>
+                    </div>
+                </div>
+                <div class="cards_main" data-category="identity">
+                    <div class="project-image project2">
+                        <img src="Assets/Diseño_Editorial.jpg" alt="Diseño_Editorial" style="height: 267px;">
+                    </div>
+                    <div class="project-info">
+                        <h3>Diseño Editorial</h3>
+                        <p>Maquetación de libros, revistas, preparación de Artes Finales para imprenta, creación de libros electrónicos con iBooks Author, o utilizando aplicaciones específicas...</p>
+                    </div>
+                </div>
+                <div class="cards_main" data-category="identity">
+                    <div class="project-image project3">
+                        <img src="Assets/Formacion.gif" alt="Formacion" style="height: 267px;">
+                    </div>
+                    <div class="project-info">
+                        <h3>Formación</h3>
+                        <p>Si eres usuario de Apple, tanto de Mac como de iPhone, iPad, Apple TV, Apple Watch... y quieres sacarle todo el provecho a tus dispositivos, aquí podrás hacerlo.</p>
+                    </div>
+                </div>
+            </div>
+    </section>
+    
+    <!-- Proyectos -->
+    <section class="projects" id="proyectos">
+        <div class="container">
+            <h2 class="section-title">Nuestros Proyectos</h2>
+            <p class="section-subtitle">Descubre algunos de nuestros trabajos más destacados</p>
+            
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">Todos los Proyectos</button>
+                <button class="filter-btn" data-filter="identity">Identidad Visual</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-category="identity">
+                    <a href="Malaga_Wifi.html" target="_blank">
+                        <div class="project-image project1">
+                        <img src="Assets/Proyecto_1_malawifi_g_1.gif" alt="" style="height: 267px;">
+                        <div class="project-overlay">
+                            <span>Ver Proyecto</span>
+                        </div>
+                    </a>
+                    </div>
+                    <div class="project-info">
+                        <h3 style="text-align: center;">Málaga Wifi</h3>
+                    </div>
+                </div>
+                <div class="project-card" data-category="identity">
+                    <a href="AOTA_Sushi.html" target="_blank">
+                        <div class="project-image project2">
+                        <img src="Assets/Proyecto_2_aotasushi_g_1.gif" alt="" style="height: 267px;">
+                        <div class="project-overlay">
+                            <span>Ver Proyecto</span>
+                        </div>
+                    </div>
+                    </a>
+                    <div class="project-info">
+                        <h3 style="text-align: center;">Aota Sushi</h3>
+                    </div>
+                </div>
+                <div class="project-card" data-category="identity">
+                    <a href="El_Sol_De_Atequera.html" target="_blank">
+                        <div class="project-image project3">
+                        <img src="Assets/Proyecto_3_elsol_g_1.gif" alt="" style="height: 267px;">
+                        <div class="project-overlay">
+                            <span>Ver Proyecto</span>
+                        </div>
+                    </div>
+                    </a>
+                    <div class="project-info">
+                        <h3 style="text-align: center;">Centenario de El Sol de Antequera</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clientes -->
+    <section class="clients">
+        <div class="container">
+            <h2 class="section-title">Nuestros Clientes</h2>
+            <p class="section-subtitle">Empresas que confían en nuestro trabajo</p>
+            
+            <div class="clients-carousel">
+                <div class="clients-track" id="clientsTrack">
+                    <div class="client-logo"><img src="Assets/Cliente_AF_PhotOn.png" alt=""></div>
+                    <div class="client-logo"><img src="Assets/Cliente_Andimed.png" alt=""></div>
+                    <div class="client-logo"><img src="Assets/Cliente_BWD.png" alt=""></div>
+                    <div class="client-logo"><img src="Assets/Cliente_Dti.png" alt=""></div>
+                    <div class="client-logo"><img src="Assets/Cliente_El_Sol.png" alt=""></div>
+                    <div class="client-logo"><img src="Assets/Cliente_Inst_Halal.png" alt=""></div>
+                    <div class="client-logo"><img src="Assets/Cliente_PedregalejoSol.png" alt=""></div>
+                    <div class="client-logo"><img src="Assets/Cliente_Pinocho.png" alt=""></div>
+                </div>
+                <button class="carousel-btn prev" onclick="moveCarousel(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next" onclick="moveCarousel(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">Hablemos sobre tu próximo proyecto</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Dirección</strong><br>
+                                Pablo Neruda 5, 4 A <br>
+                                14010 Córdoba
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Teléfono</strong><br>
+                            +34 637 51 32 51
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong><br>
+                            nosecuantos@gmail.com
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nombre de Usuario</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" required placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 DISPLAY. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Hero slider
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const indicators = document.querySelectorAll('.indicator');
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            indicators.forEach(indicator => indicator.classList.remove('active'));
+            
+            slides[index].classList.add('active');
+            indicators[index].classList.add('active');
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        // Auto slider
+        setInterval(nextSlide, 3000);
+
+        // Indicator clicks
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                currentSlide = index;
+                showSlide(currentSlide);
+            });
+        });
+        // Clients carousel
+        let carouselPosition = 0;
+        const clientsTrack = document.getElementById('clientsTrack');
+
+        function moveCarousel(direction) {
+            const cardWidth = 170; // 150px + 20px gap
+            const maxPosition = -(cardWidth * 3); // Adjust based on number of extra cards
+            
+            carouselPosition += direction * cardWidth;
+            
+            if (carouselPosition > 0) {
+                carouselPosition = maxPosition;
+            } else if (carouselPosition < maxPosition) {
+                carouselPosition = 0;
+            }
+            
+            clientsTrack.style.transform = `translateX(${carouselPosition}px)`;
+        }
+
+        // Form submission
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Mensaje enviado correctamente. Te contactaremos pronto.');
+            this.reset();
+        });
+
+        // Search functionality
+        document.querySelector('.search-box input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                const searchTerm = this.value.toLowerCase();
+                if (searchTerm) {
+                    // Simple search implementation
+                    const sections = document.querySelectorAll('section');
+                    let found = false;
+                    
+                    sections.forEach(section => {
+                        const text = section.textContent.toLowerCase();
+                        if (text.includes(searchTerm)) {
+                            section.scrollIntoView({ behavior: 'smooth' });
+                            found = true;
+                        }
+                    });
+                    
+                    if (!found) {
+                        alert('No se encontraron resultados para: ' + searchTerm);
+                    }
+                }
+            }
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add some interactive animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe service cards and project cards for animation
+        document.querySelectorAll('.service-card, .project-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+
+        // Mobile menu toggle (for future mobile menu implementation)
+        function toggleMobileMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('mobile-active');
+        }
+    </script>
+</body>
+</html>
